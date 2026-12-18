@@ -37,7 +37,6 @@ spec:
           image: us-docker.pkg.dev/cloud-ops-agents-artifacts/google-cloud-opentelemetry-collector/otelcol-google:0.166.0
           args:
             - "--config=/conf/collector.yaml"
-            - "--feature-gates=exporter.googlemanagedprometheus.intToDouble,receiver.prometheusreceiver.RemoveStartTimeAdjustment"
           ports:
             - name: otlp-grpc
               containerPort: 4317
